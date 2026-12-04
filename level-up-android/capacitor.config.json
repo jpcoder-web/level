@@ -1,0 +1,6 @@
+{
+  "appId": "app.levelup.personal",
+  "appName": "LEVEL UP",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
